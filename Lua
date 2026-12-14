@@ -1,4 +1,4 @@
--- Deobfuscated by the owner + considered a reaction
+-- Deobfuscated by owner + treated as a reaction
 
 local t1 = {}
 local v2 = unpack or table.unpack
