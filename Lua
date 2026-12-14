@@ -1,4 +1,4 @@
--- Deobfuscated by owner + treated as a reaction
+-- Deobfuscated by owner + treat as a reaction
 
 local t1 = {}
 local v2 = unpack or table.unpack
@@ -29,31 +29,31 @@ local v8 = t1.value4:MakeTab({
 	Title = "Credits",
 	Icon = "rbxassetid://15309138473"
 })
-v8:AddInfoBruton("I love using my script")
+v8:AddInfoBruton("I'm dying for honey, the script runner")
 v8:AddSection("Developers")
 v8:AddParagraph({
 	"Developer:",
-	"Muhammad"
+	"Mohamed"
 })
 v8:AddParagraph({
 	"Developer:",
-	"8n UI"
+	" 8n UI"
 })
 v8:AddParagraph({
 	"Developer:",
-	"Rafks UI"
+	" Rovax UI"
 })
 v8:AddParagraph({
-	"Developer Roblox User:",
+	"Dev Roblox User:",
 	"youssef3423samyt"
 })
 v8:AddParagraph({
 	"Executor Used:",
 	identifyexecutor and identifyexecutor() or "Unknown"
 })
-v8:AddSection({ "Contact Developer" })
+v8:AddSection({ "Contact the Developer" })
 v8:AddButton({
-	Name = "My TikTok Account",
+	Name = "My TikTok",
 	Callback = function()
     setclipboard("@nazr7r")
 
@@ -70,7 +70,7 @@ v8:AddButton({
 end
 })
 v8:AddButton({
-	Name = "My Instagram Account",
+	Name = "My Instagram",
 	Callback = function()
     setclipboard("mohamd2142_75158")
 
@@ -105,7 +105,7 @@ end
 })
 v8:AddSection({ "Server" })
 v8:AddButton({
-	Name = "Rejoin Server",
+	Name = "Rejoin",
 	Callback = function()
     game:GetService("TeleportService"):TeleportToPlaceInstance(game.PlaceId, game.JobId, t1.value1.LocalPlayer)
 end
@@ -159,7 +159,7 @@ t1.value13 = nil
 t1.value14 = workspace:WaitForChild("WorkspaceCom"):WaitForChild("001_TrafficCones")
 t1.value15 = "Prop" .. t1.value1.LocalPlayer.Name
 function t1.value16()
-    local t3 = { "Yourself" }
+    local t3 = { "Myself" }
 
     for _, player in pairs(t1.value1:GetPlayers()) do
         if player.Name ~= t1.value1.LocalPlayer.Name then
@@ -171,19 +171,19 @@ function t1.value16()
 end
 t1.value5:AddSection({ "Select Player" })
 t1.value5:AddTextBox({
-	Name = "Type 3 letters of player name",
+	Name = "Type 3 letters of the player's name",
 	Default = "",
-	Placeholder = "Example: moh or self",
+	Placeholder = "e.g. moh or myself",
 	Callback = function(p1)
     if p1 == "" then
         return
     end
     local v106 = string.lower(p1)
-    if v106 == "self" or (v106 == "yourself" or v106 == "me") then
+    if v106 == "نفسي" or (v106 == "علي نفسي" or v106 == "self") then
         t1.value6 = t1.value1.LocalPlayer.Name
 
         local s11 = "Tools"
-        local s12 = "Selected: Yourself"
+        local s12 = "Selected: Myself"
 
         pcall(function()
             t1.value3:Notify({
@@ -244,7 +244,7 @@ t1.value17 = value5:AddDropdown({
 	Name = "Select Player",
 	Options = v10,
 	Callback = function(p2)
-    t1.value6 = p2 == "Yourself" and t1.value1.LocalPlayer.Name or p2
+    t1.value6 = p2 == "Myself" and t1.value1.LocalPlayer.Name or p2
 
     local v120 = "Selected: " .. t1.value6
     local s16 = "Tools"
@@ -298,7 +298,7 @@ pcall(function()
             PropMaker.Parent = v123
 
             local s17 = "PropMaker"
-            local s18 = "Tool is ready in your hand!"
+            local s18 = " Tool is ready in your hand!"
 
             pcall(function()
                 t1.value3:Notify({
@@ -318,7 +318,7 @@ pcall(function()
 		Name = "Get PropMaker",
 		Callback = function()
         local s19 = "PropMaker"
-        local s20 = "Wait, getting the prop box"
+        local s20 = "Wait while I fetch the tool"
 
         pcall(function()
             t1.value3:Notify({
@@ -405,9 +405,9 @@ t1.value5:AddSlider({
     t1.value11 = p8
 end
 })
-t1.value5:AddSection({ "Controls" })
+t1.value5:AddSection({ "Control" })
 t1.value5:AddToggle({
-	Name = "Enable / Disable",
+	Name = "Start / Stop",
 	Default = false,
 	Callback = function(p9)
     if p9 then
@@ -457,7 +457,7 @@ t1.value5:AddToggle({
         end)
 
         local s23 = "Tools"
-        local s24 = "Enabled"
+        local s24 = "Started"
 
         pcall(function()
             t1.value3:Notify({
@@ -475,7 +475,7 @@ t1.value5:AddToggle({
     end
 
     local s25 = "Tools"
-    local s26 = "Disabled"
+    local s26 = "Stopped"
 
     pcall(function()
         t1.value3:Notify({
@@ -514,7 +514,7 @@ t1.value20 = v11:AddDropdown({
 	Callback = function(p10)
     t1.value19 = p10
     getgenv().Target = p10
-    print("Selected player: " .. tostring(p10))
+    print("Player selected: " .. tostring(p10))
 end
 })
 v11:AddButton({
@@ -553,10 +553,10 @@ v11:AddButton({
 end
 })
 v11:AddButton({
-	Name = "Teleport to Player",
+	Name = "Teleport To Player",
 	Callback = function()
     if not t1.value19 or not t1.value1:FindFirstChild(t1.value19) then
-        print("Error: Player not selected or does not exist")
+        print("Error: Player not selected or doesn't exist")
 
         return
     end
@@ -565,7 +565,7 @@ v11:AddButton({
     local v149 = Character and Character:FindFirstChild("HumanoidRootPart")
 
     if not v149 then
-        warn("Error: Local player HumanoidRootPart not found")
+        warn("Error: Local player's HumanoidRootPart not found")
 
         return
     end
@@ -578,7 +578,7 @@ v11:AddButton({
         return
     end
 
-    print("Error: Target player not found or no HumanoidRootPart")
+    print("Error: Target player not found or has no HumanoidRootPart")
 end
 })
 v11:AddToggle({
@@ -629,10 +629,10 @@ v11:AddSection({
 	Name = "Tool Griefing"
 })
 v11:AddSection({
-	Name = "Sometimes it freezes, God willing I'll fix it in next update"
+	Name = "Sometimes it hangs, I'll fix it in a future update"
 })
 v11:AddSection({
-	Name = "If something doesn't work, click it again"
+	Name = "If something doesn't work, press it again"
 })
 t1.value21 = game:GetService("ReplicatedStorage")
 game:GetService("TweenService")
@@ -709,7 +709,7 @@ v11:AddButton({
 
             return
         end
-        t1.value23("REXM SYSTEM", "Started trapping players in server, " .. #t8 .. " players!")
+        t1.value23("REXM SYSTEM", "Started trapping " .. #t8 .. " players, boss!")
         local function v889(p14)
             if not p14 or not p14.Character then
                 return false
@@ -904,7 +904,7 @@ v11:AddButton({
                 task.wait(0.2)
             end
         end
-        t1.value23("REX HUB", "Players trapped!")
+        t1.value23("REX HUB", "Players trapped, boss!")
     end)
 end
 })
@@ -1115,7 +1115,7 @@ v11:AddButton({
 end
 })
 v11:AddButton({
-	Name = "Pull Selected Player to You",
+	Name = "Drag Selected Player To You",
 	Callback = function()
     local v173 = t1.value21:FindFirstChild("RE") or workspace
     local v174 = v173:FindFirstChild("1Too1l")
@@ -1507,7 +1507,7 @@ v11:AddButton({
                 t1.value23("Killed", "Killed " .. t1value19.Name .. " for you")
             end
         end)
-        t1.value23("REXM HUB", "Killed player for you" .. t1value19.Name)
+        t1.value23("REXM HUB", "Killed the player for you, " .. t1value19.Name)
     end)
 end
 })
@@ -1777,7 +1777,7 @@ v11:AddDropdown({
 	Options = {
 		"Bus",
 		"Couch",
-		"Couch Without Going To Target [BETA]"
+		"Couch Go To Target [BETA]"
 	},
 	Default = "",
 	Callback = function(p17)
@@ -1793,7 +1793,7 @@ end
 function t1.value30()
 end
 v11:AddButton({
-	Name = "Activate on Player",
+	Name = "Activate On Selected",
 	Callback = function()
     local v186 = not t1.value19
 
@@ -1811,7 +1811,7 @@ v11:AddButton({
         return
     end
 
-    if t1.value26 == "Couch Without Going To Target [BETA]" then
+    if t1.value26 == "Couch Go To Target [BETA]" then
         t1.value28()
 
         return
@@ -1920,7 +1920,7 @@ v11:AddButton({
 end
 })
 v11:AddButton({
-	Name = "Pull Selected Player to You",
+	Name = "Drag Selected Player To You (Bus)",
 	Callback = function()
     local v197 = not t1.value19
 
@@ -1938,7 +1938,7 @@ v11:AddButton({
         return
     end
 
-    if t1.value26 == "Couch Without Going To Target [BETA]" then
+    if t1.value26 == "Couch Go To Target [BETA]" then
         t1.value30()
 
         return
@@ -2034,7 +2034,7 @@ v11:AddButton({
 end
 })
 v11:AddButton({
-	Name = "Build/Paint Base for Selected Player",
+	Name = "Ban Target From Own House",
 	Callback = function()
     if not t1.value19 then
         return
@@ -2230,7 +2230,7 @@ v11:AddButton({
 end
 })
 v11:AddToggle({
-	Name = "Enable Auto Fling on Selected Player 😍",
+	Name = "Auto Fling Selected 😍",
 	Default = false,
 	Callback = function(p21)
     local v259 = p21
@@ -2359,7 +2359,7 @@ local function v14(p22)
             task.wait()
         until Backpack:FindFirstChild("SoccerBall")
 
-        Backpack.SoccerBall.Parent = v275;;
+        Backpack.SoccerBall.Parent = v275;
         (nil):FindFirstChild("Soccer" .. LocalPlayer.Name)
 
         repeat
@@ -2440,7 +2440,7 @@ local function v14(p22)
     end
 end
 v11:AddButton({
-	Name = "Ball Fling",
+	Name = "Fling Ball",
 	Callback = function()
     v14(game:GetService("Players")[t1.value19])
 end
@@ -2449,7 +2449,7 @@ v11:AddSection({
 	Name = "Vehicle Fling"
 })
 v11:AddButton({
-	Name = "Vehicle Fling - Bro",
+	Name = "Fling - Vehicle Pro",
 	Callback = function()
     if not t1.value19 or not game.Players:FindFirstChild(t1.value19) then
         return
@@ -2556,7 +2556,7 @@ v11:AddButton({
 end
 })
 v11:AddButton({
-	Name = "Fast Vehicle Fling - Bro",
+	Name = "Fast Vehicle Fling - Pro",
 	Callback = function()
     local LocalPlayer = game.Players.LocalPlayer
     local Character = LocalPlayer.Character
@@ -2612,11 +2612,11 @@ v11:AddButton({
 end
 })
 v11:AddSection({
-	Name = "Click Player You Want After Taking The Item"
+	Name = "Click a player after grabbing the tool you want to use"
 })
 v11:AddButton({
 	Name = "Doors :) [Normal]",
-	Description = "It sometimes freezes",
+	Description = "Sometimes it hangs",
 	Callback = function()
     local Players = game:GetService("Players")
     local Workspace = game:GetService("Workspace")
@@ -2748,7 +2748,7 @@ v11:AddButton({
 end
 })
 v11:AddButton({
-	Name = "Click Player You Want While Holding Tool (Tool)",
+	Name = "Click Player While Holding Tool (Tool)",
 	Callback = function()
     local Players = game:GetService("Players")
     local ReplicatedStorage = game:GetService("ReplicatedStorage")
@@ -2893,7 +2893,7 @@ v11:AddButton({
 end
 })
 v11:AddButton({
-	Name = "Click Player While Holding Tool Ball Fling (Tool)",
+	Name = "Click Player While Holding Tool - Ball Fling (Tool)",
 	Callback = function()
     local Players = game:GetService("Players")
 
@@ -2948,7 +2948,7 @@ v11:AddButton({
 
             if SoccerBall then
                 SoccerBall.Parent = v1073
-            end;;
+            end;
 
             (nil):FindFirstChild("Soccer" .. LocalPlayer2.Name)
 
@@ -3046,7 +3046,7 @@ v11:AddButton({
 end
 })
 v11:AddButton({
-	Name = "Click Player To Die While Holding Tool (Tool)",
+	Name = "Click Player While Holding Tool - Kill (Tool)",
 	Callback = function()
     local Players = game:GetService("Players")
     local ReplicatedStorage = game:GetService("ReplicatedStorage")
@@ -3243,7 +3243,7 @@ v11:AddButton({
 end
 })
 v11:AddSection({
-	Name = "Kill All In Server With All Methods Above"
+	Name = "Kill Everyone in Server With All Methods Above"
 })
 v11:AddButton({
 	Name = "Kill All With Bus",
@@ -3368,7 +3368,7 @@ v11:AddButton({
 end
 })
 v11:AddButton({
-	Name = "Ban House For All",
+	Name = "House Ban Everyone",
 	Callback = function()
     local ReplicatedStorage = game:GetService("ReplicatedStorage")
     local Players = game:GetService("Players")
@@ -3406,4 +3406,5 @@ v11:AddButton({
                     if not v1151:FindFirstChild(LocalPlayer.Name .. "House") then
                         local v1155
                         local GetChildren = v1151.GetChildren
-                        for _,
+                        for _, v5 in pairs(GetChildren(v1151)) do
+                            if v5.Name == "For Sale" then
